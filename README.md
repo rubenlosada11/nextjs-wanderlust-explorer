@@ -1,5 +1,7 @@
 # Wanderlust Explorer
 
+**Live demo:** [wanderlust.rubenlosada.com](http://wanderlust.rubenlosada.com/)
+
 ## Overview
 
 Wanderlust Explorer is a travel-tech discovery app for browsing, searching, filtering, and
@@ -11,7 +13,8 @@ photography-led visual design.
 
 ## Features
 
-- **Home** — hero, value proposition, category shortcuts, and a top-rated experiences preview.
+- **Home** — auto-rotating hero image carousel, value proposition, category shortcuts, and a
+  top-rated experiences preview.
 - **Experiences explorer** — search by title, filter by category and destination, live result
   count, responsive card grid, and a helpful empty state.
 - **Shareable URL state** — every search/filter combination lives in the URL query string, so
@@ -91,6 +94,9 @@ Pages stay thin Server Components that fetch/compute data (dataset lookups, `not
 `generateMetadata`); interactive UI is pushed down into dedicated `*View` Client Components.
 
 ## Running Locally
+
+Try it live first at [wanderlust.rubenlosada.com](http://wanderlust.rubenlosada.com/), or run it
+yourself:
 
 ```bash
 npm install

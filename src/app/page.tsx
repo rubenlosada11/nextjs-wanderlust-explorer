@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import ExperienceCard from "@/components/ExperienceCard";
+import HeroCarousel from "@/components/HeroCarousel";
 import { CATEGORIES, EXPERIENCES } from "@/data/experiences";
 import type { Category } from "@/types/experience";
 
@@ -46,16 +46,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="relative h-72 overflow-hidden rounded-3xl sm:h-96 lg:h-[28rem]">
-            <Image
-              src="https://picsum.photos/seed/wanderlust-hero/1200/1400"
-              alt="Traveler overlooking a mountain valley at sunrise"
-              fill
-              sizes="(min-width: 1024px) 40vw, 100vw"
-              className="object-cover"
-              priority
-            />
-          </div>
+          <HeroCarousel />
         </div>
       </section>
 
