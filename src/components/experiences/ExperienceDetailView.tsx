@@ -7,6 +7,7 @@ import FavoriteButton from "@/components/FavoriteButton";
 import DetailPromoBanner from "@/components/experiences/DetailPromoBanner";
 import DetailIncludedList from "@/components/experiences/DetailIncludedList";
 import DetailRelatedExperiences from "@/components/experiences/DetailRelatedExperiences";
+import ExperienceReviews from "@/components/experiences/ExperienceReviews";
 import { DESTINATION_COORDINATES } from "@/data/destinationCoordinates";
 import { EXPERIENCES } from "@/data/experiences";
 import { splitTitle } from "@/lib/splitTitle";
@@ -103,6 +104,8 @@ export default function ExperienceDetailView({ experience }: { experience: Exper
           </div>
         </div>
       )}
+
+      <ExperienceReviews reviews={experience.reviews} />
     </div>
   );
 }

@@ -12,7 +12,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-bangkok-thailand/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"I cried. It was probably the wind.\" — Sensitive Traveler",
-    imageCaption: "Not photoshopped, just lucky lighting."
+    imageCaption: "Not photoshopped, just lucky lighting.",
+    reviews: [
+      {
+        id: "adventure-bangkok-thailand-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "adventure-bangkok-thailand-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "adventure-bangkok-thailand-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "adventure-bangkok-thailand-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "culture-bangkok-thailand",
@@ -25,7 +55,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-bangkok-thailand/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"I came for the photo, I stayed out of confusion.\" — Tourist",
-    imageCaption: "Individual results may vary. This photo did not."
+    imageCaption: "Individual results may vary. This photo did not.",
+    reviews: [
+      {
+        id: "culture-bangkok-thailand-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "culture-bangkok-thailand-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "culture-bangkok-thailand-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "food-bangkok-thailand",
@@ -38,7 +91,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-bangkok-thailand/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"I have never laughed or suffered more simultaneously.\" — Local Legend",
-    imageCaption: "Picture unrelated. Emotionally, at least."
+    imageCaption: "Picture unrelated. Emotionally, at least.",
+    reviews: [
+      {
+        id: "food-bangkok-thailand-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "food-bangkok-thailand-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "food-bangkok-thailand-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "food-bangkok-thailand-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "wellness-bangkok-thailand",
@@ -51,7 +134,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-bangkok-thailand/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Booked it twice by accident. No regrets either time.\" — Loyal Fan",
-    imageCaption: "Photographer refused hazard pay."
+    imageCaption: "Photographer refused hazard pay.",
+    reviews: [
+      {
+        id: "wellness-bangkok-thailand-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "wellness-bangkok-thailand-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "wellness-bangkok-thailand-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "nature-bangkok-thailand",
@@ -64,7 +170,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-bangkok-thailand/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Five stars. Would not survive a sixth.\" — Adventurer",
-    imageCaption: "Accuracy not guaranteed, ambiance is."
+    imageCaption: "Accuracy not guaranteed, ambiance is.",
+    reviews: [
+      {
+        id: "nature-bangkok-thailand-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "nature-bangkok-thailand-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "nature-bangkok-thailand-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "nature-bangkok-thailand-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "adventure-split-croatia",
@@ -77,7 +213,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-split-croatia/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Told everyone back home. They didn't believe me.\" — Storyteller",
-    imageCaption: "No filter, several regrets."
+    imageCaption: "No filter, several regrets.",
+    reviews: [
+      {
+        id: "adventure-split-croatia-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "adventure-split-croatia-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "adventure-split-croatia-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "culture-split-croatia",
@@ -90,7 +249,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-split-croatia/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Somehow exactly what I didn't know I needed.\" — Convert",
-    imageCaption: "Actual view may include more tourists."
+    imageCaption: "Actual view may include more tourists.",
+    reviews: [
+      {
+        id: "culture-split-croatia-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "culture-split-croatia-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "culture-split-croatia-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "culture-split-croatia-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "food-split-croatia",
@@ -103,7 +292,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-split-croatia/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"My travel insurance agent has some questions.\" — Thrill Seeker",
-    imageCaption: "Slightly more scenic than the actual bus ride there."
+    imageCaption: "Slightly more scenic than the actual bus ride there.",
+    reviews: [
+      {
+        id: "food-split-croatia-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "food-split-croatia-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "food-split-croatia-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "wellness-split-croatia",
@@ -116,7 +328,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-split-croatia/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"My feet are still recovering. My soul, however, thrives.\" — Optimist",
-    imageCaption: "Photographic accuracy: aspirational."
+    imageCaption: "Photographic accuracy: aspirational.",
+    reviews: [
+      {
+        id: "wellness-split-croatia-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "wellness-split-croatia-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "wellness-split-croatia-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "wellness-split-croatia-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "nature-split-croatia",
@@ -129,7 +371,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-split-croatia/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Booked on a whim. Left with a personality change.\" — New Person",
-    imageCaption: "This photo has more likes than the guide has certifications."
+    imageCaption: "This photo has more likes than the guide has certifications.",
+    reviews: [
+      {
+        id: "nature-split-croatia-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "nature-split-croatia-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "nature-split-croatia-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "adventure-lisbon-portugal",
@@ -142,7 +407,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-lisbon-portugal/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Underpromised, wildly overdelivered, mildly concerning.\" — Realist",
-    imageCaption: "Taken seconds before it started raining."
+    imageCaption: "Taken seconds before it started raining.",
+    reviews: [
+      {
+        id: "adventure-lisbon-portugal-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "adventure-lisbon-portugal-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "adventure-lisbon-portugal-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "adventure-lisbon-portugal-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "culture-lisbon-portugal",
@@ -155,7 +450,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-lisbon-portugal/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Would recommend, mostly out of spite.\" — Verified Traveler",
-    imageCaption: "Stock photo. Actual location may be nicer."
+    imageCaption: "Stock photo. Actual location may be nicer.",
+    reviews: [
+      {
+        id: "culture-lisbon-portugal-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "culture-lisbon-portugal-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "culture-lisbon-portugal-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "food-lisbon-portugal",
@@ -168,7 +486,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-lisbon-portugal/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"I cried. It was probably the wind.\" — Sensitive Traveler",
-    imageCaption: "Not photoshopped, just lucky lighting."
+    imageCaption: "Not photoshopped, just lucky lighting.",
+    reviews: [
+      {
+        id: "food-lisbon-portugal-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "food-lisbon-portugal-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "food-lisbon-portugal-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "food-lisbon-portugal-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "wellness-lisbon-portugal",
@@ -181,7 +529,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-lisbon-portugal/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"I came for the photo, I stayed out of confusion.\" — Tourist",
-    imageCaption: "Individual results may vary. This photo did not."
+    imageCaption: "Individual results may vary. This photo did not.",
+    reviews: [
+      {
+        id: "wellness-lisbon-portugal-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "wellness-lisbon-portugal-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "wellness-lisbon-portugal-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "nature-lisbon-portugal",
@@ -194,7 +565,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-lisbon-portugal/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"I have never laughed or suffered more simultaneously.\" — Local Legend",
-    imageCaption: "Picture unrelated. Emotionally, at least."
+    imageCaption: "Picture unrelated. Emotionally, at least.",
+    reviews: [
+      {
+        id: "nature-lisbon-portugal-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "nature-lisbon-portugal-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "nature-lisbon-portugal-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "nature-lisbon-portugal-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "adventure-kyoto-japan",
@@ -207,7 +608,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-kyoto-japan/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"The brochure undersold this by a lot, honestly.\" — Believer",
-    imageCaption: "Filter used: none. Luck used: plenty."
+    imageCaption: "Filter used: none. Luck used: plenty.",
+    reviews: [
+      {
+        id: "adventure-kyoto-japan-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "adventure-kyoto-japan-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "adventure-kyoto-japan-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "culture-kyoto-japan",
@@ -220,7 +644,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-kyoto-japan/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Genuinely can't stop thinking about it. Send help.\" — Anonymous",
-    imageCaption: "Colors slightly enhanced by pure vibes."
+    imageCaption: "Colors slightly enhanced by pure vibes.",
+    reviews: [
+      {
+        id: "culture-kyoto-japan-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "culture-kyoto-japan-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "culture-kyoto-japan-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "culture-kyoto-japan-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "food-kyoto-japan",
@@ -233,7 +687,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-kyoto-japan/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Told everyone back home. They didn't believe me.\" — Storyteller",
-    imageCaption: "No filter, several regrets."
+    imageCaption: "No filter, several regrets.",
+    reviews: [
+      {
+        id: "food-kyoto-japan-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "food-kyoto-japan-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "food-kyoto-japan-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "wellness-kyoto-japan",
@@ -246,7 +723,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-kyoto-japan/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Somehow exactly what I didn't know I needed.\" — Convert",
-    imageCaption: "Actual view may include more tourists."
+    imageCaption: "Actual view may include more tourists.",
+    reviews: [
+      {
+        id: "wellness-kyoto-japan-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "wellness-kyoto-japan-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "wellness-kyoto-japan-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "wellness-kyoto-japan-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "nature-kyoto-japan",
@@ -259,7 +766,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-kyoto-japan/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"My travel insurance agent has some questions.\" — Thrill Seeker",
-    imageCaption: "Slightly more scenic than the actual bus ride there."
+    imageCaption: "Slightly more scenic than the actual bus ride there.",
+    reviews: [
+      {
+        id: "nature-kyoto-japan-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "nature-kyoto-japan-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "nature-kyoto-japan-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "adventure-cape-town-south-africa",
@@ -272,7 +802,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-cape-town-south-africa/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Ten out of ten, negative one regrets.\" — Math Enthusiast",
-    imageCaption: "Photo taken before anyone got tired."
+    imageCaption: "Photo taken before anyone got tired.",
+    reviews: [
+      {
+        id: "adventure-cape-town-south-africa-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "adventure-cape-town-south-africa-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "adventure-cape-town-south-africa-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "adventure-cape-town-south-africa-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "culture-cape-town-south-africa",
@@ -285,7 +845,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-cape-town-south-africa/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Better than my last three relationships, honestly.\" — A Regular",
-    imageCaption: "This is what marketing looked like on a good day."
+    imageCaption: "This is what marketing looked like on a good day.",
+    reviews: [
+      {
+        id: "culture-cape-town-south-africa-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "culture-cape-town-south-africa-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "culture-cape-town-south-africa-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "food-cape-town-south-africa",
@@ -298,7 +881,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-cape-town-south-africa/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Underpromised, wildly overdelivered, mildly concerning.\" — Realist",
-    imageCaption: "Taken seconds before it started raining."
+    imageCaption: "Taken seconds before it started raining.",
+    reviews: [
+      {
+        id: "food-cape-town-south-africa-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "food-cape-town-south-africa-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "food-cape-town-south-africa-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "food-cape-town-south-africa-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "wellness-cape-town-south-africa",
@@ -311,7 +924,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-cape-town-south-africa/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Would recommend, mostly out of spite.\" — Verified Traveler",
-    imageCaption: "Stock photo. Actual location may be nicer."
+    imageCaption: "Stock photo. Actual location may be nicer.",
+    reviews: [
+      {
+        id: "wellness-cape-town-south-africa-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "wellness-cape-town-south-africa-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "wellness-cape-town-south-africa-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "nature-cape-town-south-africa",
@@ -324,7 +960,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-cape-town-south-africa/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"I cried. It was probably the wind.\" — Sensitive Traveler",
-    imageCaption: "Not photoshopped, just lucky lighting."
+    imageCaption: "Not photoshopped, just lucky lighting.",
+    reviews: [
+      {
+        id: "nature-cape-town-south-africa-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "nature-cape-town-south-africa-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "nature-cape-town-south-africa-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "nature-cape-town-south-africa-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "adventure-reykjavik-iceland",
@@ -337,7 +1003,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-reykjavik-iceland/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"10/10, my group chat has not recovered.\" — Repeat Customer",
-    imageCaption: "Photographer refused hazard pay."
+    imageCaption: "Photographer refused hazard pay.",
+    reviews: [
+      {
+        id: "adventure-reykjavik-iceland-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "adventure-reykjavik-iceland-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "adventure-reykjavik-iceland-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "culture-reykjavik-iceland",
@@ -350,7 +1039,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-reykjavik-iceland/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"The guide lied about 'almost there' at least four times.\" — Skeptic",
-    imageCaption: "Accuracy not guaranteed, ambiance is."
+    imageCaption: "Accuracy not guaranteed, ambiance is.",
+    reviews: [
+      {
+        id: "culture-reykjavik-iceland-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "culture-reykjavik-iceland-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "culture-reykjavik-iceland-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "culture-reykjavik-iceland-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "food-reykjavik-iceland",
@@ -363,7 +1082,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-reykjavik-iceland/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"The brochure undersold this by a lot, honestly.\" — Believer",
-    imageCaption: "Filter used: none. Luck used: plenty."
+    imageCaption: "Filter used: none. Luck used: plenty.",
+    reviews: [
+      {
+        id: "food-reykjavik-iceland-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "food-reykjavik-iceland-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "food-reykjavik-iceland-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "wellness-reykjavik-iceland",
@@ -376,7 +1118,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-reykjavik-iceland/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Genuinely can't stop thinking about it. Send help.\" — Anonymous",
-    imageCaption: "Colors slightly enhanced by pure vibes."
+    imageCaption: "Colors slightly enhanced by pure vibes.",
+    reviews: [
+      {
+        id: "wellness-reykjavik-iceland-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "wellness-reykjavik-iceland-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "wellness-reykjavik-iceland-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "wellness-reykjavik-iceland-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "nature-reykjavik-iceland",
@@ -389,7 +1161,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-reykjavik-iceland/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Told everyone back home. They didn't believe me.\" — Storyteller",
-    imageCaption: "No filter, several regrets."
+    imageCaption: "No filter, several regrets.",
+    reviews: [
+      {
+        id: "nature-reykjavik-iceland-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "nature-reykjavik-iceland-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "nature-reykjavik-iceland-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "adventure-mexico-city-mexico",
@@ -402,7 +1197,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-mexico-city-mexico/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Left my dignity somewhere back at the start.\" — First-Timer",
-    imageCaption: "Photographic accuracy: aspirational."
+    imageCaption: "Photographic accuracy: aspirational.",
+    reviews: [
+      {
+        id: "adventure-mexico-city-mexico-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "adventure-mexico-city-mexico-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "adventure-mexico-city-mexico-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "adventure-mexico-city-mexico-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "culture-mexico-city-mexico",
@@ -415,7 +1240,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-mexico-city-mexico/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Would trade my Wi-Fi for this again in a heartbeat.\" — Digital Nomad",
-    imageCaption: "This photo has more likes than the guide has certifications."
+    imageCaption: "This photo has more likes than the guide has certifications.",
+    reviews: [
+      {
+        id: "culture-mexico-city-mexico-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "culture-mexico-city-mexico-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "culture-mexico-city-mexico-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "food-mexico-city-mexico",
@@ -428,7 +1276,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-mexico-city-mexico/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Ten out of ten, negative one regrets.\" — Math Enthusiast",
-    imageCaption: "Photo taken before anyone got tired."
+    imageCaption: "Photo taken before anyone got tired.",
+    reviews: [
+      {
+        id: "food-mexico-city-mexico-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "food-mexico-city-mexico-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "food-mexico-city-mexico-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "food-mexico-city-mexico-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "wellness-mexico-city-mexico",
@@ -441,7 +1319,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-mexico-city-mexico/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Better than my last three relationships, honestly.\" — A Regular",
-    imageCaption: "This is what marketing looked like on a good day."
+    imageCaption: "This is what marketing looked like on a good day.",
+    reviews: [
+      {
+        id: "wellness-mexico-city-mexico-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "wellness-mexico-city-mexico-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "wellness-mexico-city-mexico-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "nature-mexico-city-mexico",
@@ -454,7 +1355,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-mexico-city-mexico/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Underpromised, wildly overdelivered, mildly concerning.\" — Realist",
-    imageCaption: "Taken seconds before it started raining."
+    imageCaption: "Taken seconds before it started raining.",
+    reviews: [
+      {
+        id: "nature-mexico-city-mexico-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "nature-mexico-city-mexico-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "nature-mexico-city-mexico-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "nature-mexico-city-mexico-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "adventure-marrakech-morocco",
@@ -467,7 +1398,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-marrakech-morocco/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Booked it twice by accident. No regrets either time.\" — Loyal Fan",
-    imageCaption: "Individual results may vary. This photo did not."
+    imageCaption: "Individual results may vary. This photo did not.",
+    reviews: [
+      {
+        id: "adventure-marrakech-morocco-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "adventure-marrakech-morocco-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "adventure-marrakech-morocco-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "culture-marrakech-morocco",
@@ -480,7 +1434,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-marrakech-morocco/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Five stars. Would not survive a sixth.\" — Adventurer",
-    imageCaption: "Picture unrelated. Emotionally, at least."
+    imageCaption: "Picture unrelated. Emotionally, at least.",
+    reviews: [
+      {
+        id: "culture-marrakech-morocco-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "culture-marrakech-morocco-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "culture-marrakech-morocco-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "culture-marrakech-morocco-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "food-marrakech-morocco",
@@ -493,7 +1477,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-marrakech-morocco/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"10/10, my group chat has not recovered.\" — Repeat Customer",
-    imageCaption: "Photographer refused hazard pay."
+    imageCaption: "Photographer refused hazard pay.",
+    reviews: [
+      {
+        id: "food-marrakech-morocco-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "food-marrakech-morocco-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "food-marrakech-morocco-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "wellness-marrakech-morocco",
@@ -506,7 +1513,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-marrakech-morocco/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"The guide lied about 'almost there' at least four times.\" — Skeptic",
-    imageCaption: "Accuracy not guaranteed, ambiance is."
+    imageCaption: "Accuracy not guaranteed, ambiance is.",
+    reviews: [
+      {
+        id: "wellness-marrakech-morocco-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "wellness-marrakech-morocco-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "wellness-marrakech-morocco-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "wellness-marrakech-morocco-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "nature-marrakech-morocco",
@@ -519,7 +1556,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-marrakech-morocco/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"The brochure undersold this by a lot, honestly.\" — Believer",
-    imageCaption: "Filter used: none. Luck used: plenty."
+    imageCaption: "Filter used: none. Luck used: plenty.",
+    reviews: [
+      {
+        id: "nature-marrakech-morocco-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "nature-marrakech-morocco-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "nature-marrakech-morocco-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "adventure-queenstown-new-zealand",
@@ -532,7 +1592,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-queenstown-new-zealand/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"My feet are still recovering. My soul, however, thrives.\" — Optimist",
-    imageCaption: "Actual view may include more tourists."
+    imageCaption: "Actual view may include more tourists.",
+    reviews: [
+      {
+        id: "adventure-queenstown-new-zealand-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "adventure-queenstown-new-zealand-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "adventure-queenstown-new-zealand-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "adventure-queenstown-new-zealand-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "culture-queenstown-new-zealand",
@@ -545,7 +1635,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-queenstown-new-zealand/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Booked on a whim. Left with a personality change.\" — New Person",
-    imageCaption: "Slightly more scenic than the actual bus ride there."
+    imageCaption: "Slightly more scenic than the actual bus ride there.",
+    reviews: [
+      {
+        id: "culture-queenstown-new-zealand-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "culture-queenstown-new-zealand-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "culture-queenstown-new-zealand-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "food-queenstown-new-zealand",
@@ -558,7 +1671,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-queenstown-new-zealand/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Left my dignity somewhere back at the start.\" — First-Timer",
-    imageCaption: "Photographic accuracy: aspirational."
+    imageCaption: "Photographic accuracy: aspirational.",
+    reviews: [
+      {
+        id: "food-queenstown-new-zealand-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "food-queenstown-new-zealand-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "food-queenstown-new-zealand-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "food-queenstown-new-zealand-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "wellness-queenstown-new-zealand",
@@ -571,7 +1714,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-queenstown-new-zealand/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Would trade my Wi-Fi for this again in a heartbeat.\" — Digital Nomad",
-    imageCaption: "This photo has more likes than the guide has certifications."
+    imageCaption: "This photo has more likes than the guide has certifications.",
+    reviews: [
+      {
+        id: "wellness-queenstown-new-zealand-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "wellness-queenstown-new-zealand-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "wellness-queenstown-new-zealand-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "nature-queenstown-new-zealand",
@@ -584,7 +1750,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-queenstown-new-zealand/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Ten out of ten, negative one regrets.\" — Math Enthusiast",
-    imageCaption: "Photo taken before anyone got tired."
+    imageCaption: "Photo taken before anyone got tired.",
+    reviews: [
+      {
+        id: "nature-queenstown-new-zealand-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "nature-queenstown-new-zealand-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "nature-queenstown-new-zealand-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "nature-queenstown-new-zealand-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "adventure-hoi-an-vietnam",
@@ -597,7 +1793,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-hoi-an-vietnam/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"I came for the photo, I stayed out of confusion.\" — Tourist",
-    imageCaption: "Stock photo. Actual location may be nicer."
+    imageCaption: "Stock photo. Actual location may be nicer.",
+    reviews: [
+      {
+        id: "adventure-hoi-an-vietnam-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "adventure-hoi-an-vietnam-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "adventure-hoi-an-vietnam-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "culture-hoi-an-vietnam",
@@ -610,7 +1829,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-hoi-an-vietnam/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"I have never laughed or suffered more simultaneously.\" — Local Legend",
-    imageCaption: "Not photoshopped, just lucky lighting."
+    imageCaption: "Not photoshopped, just lucky lighting.",
+    reviews: [
+      {
+        id: "culture-hoi-an-vietnam-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "culture-hoi-an-vietnam-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "culture-hoi-an-vietnam-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "culture-hoi-an-vietnam-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "food-hoi-an-vietnam",
@@ -623,7 +1872,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-hoi-an-vietnam/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Booked it twice by accident. No regrets either time.\" — Loyal Fan",
-    imageCaption: "Individual results may vary. This photo did not."
+    imageCaption: "Individual results may vary. This photo did not.",
+    reviews: [
+      {
+        id: "food-hoi-an-vietnam-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "food-hoi-an-vietnam-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "food-hoi-an-vietnam-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "wellness-hoi-an-vietnam",
@@ -636,7 +1908,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-hoi-an-vietnam/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Five stars. Would not survive a sixth.\" — Adventurer",
-    imageCaption: "Picture unrelated. Emotionally, at least."
+    imageCaption: "Picture unrelated. Emotionally, at least.",
+    reviews: [
+      {
+        id: "wellness-hoi-an-vietnam-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "wellness-hoi-an-vietnam-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "wellness-hoi-an-vietnam-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "wellness-hoi-an-vietnam-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "nature-hoi-an-vietnam",
@@ -649,7 +1951,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-hoi-an-vietnam/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"10/10, my group chat has not recovered.\" — Repeat Customer",
-    imageCaption: "Photographer refused hazard pay."
+    imageCaption: "Photographer refused hazard pay.",
+    reviews: [
+      {
+        id: "nature-hoi-an-vietnam-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "nature-hoi-an-vietnam-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "nature-hoi-an-vietnam-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "adventure-santorini-greece",
@@ -662,7 +1987,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-santorini-greece/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Somehow exactly what I didn't know I needed.\" — Convert",
-    imageCaption: "Colors slightly enhanced by pure vibes."
+    imageCaption: "Colors slightly enhanced by pure vibes.",
+    reviews: [
+      {
+        id: "adventure-santorini-greece-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "adventure-santorini-greece-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "adventure-santorini-greece-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "adventure-santorini-greece-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "culture-santorini-greece",
@@ -675,7 +2030,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-santorini-greece/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"My travel insurance agent has some questions.\" — Thrill Seeker",
-    imageCaption: "No filter, several regrets."
+    imageCaption: "No filter, several regrets.",
+    reviews: [
+      {
+        id: "culture-santorini-greece-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "culture-santorini-greece-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "culture-santorini-greece-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "food-santorini-greece",
@@ -688,7 +2066,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-santorini-greece/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"My feet are still recovering. My soul, however, thrives.\" — Optimist",
-    imageCaption: "Actual view may include more tourists."
+    imageCaption: "Actual view may include more tourists.",
+    reviews: [
+      {
+        id: "food-santorini-greece-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "food-santorini-greece-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "food-santorini-greece-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "food-santorini-greece-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "wellness-santorini-greece",
@@ -701,7 +2109,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-santorini-greece/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Booked on a whim. Left with a personality change.\" — New Person",
-    imageCaption: "Slightly more scenic than the actual bus ride there."
+    imageCaption: "Slightly more scenic than the actual bus ride there.",
+    reviews: [
+      {
+        id: "wellness-santorini-greece-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "wellness-santorini-greece-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "wellness-santorini-greece-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "nature-santorini-greece",
@@ -714,7 +2145,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-santorini-greece/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Left my dignity somewhere back at the start.\" — First-Timer",
-    imageCaption: "Photographic accuracy: aspirational."
+    imageCaption: "Photographic accuracy: aspirational.",
+    reviews: [
+      {
+        id: "nature-santorini-greece-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "nature-santorini-greece-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "nature-santorini-greece-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "nature-santorini-greece-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "adventure-cusco-peru",
@@ -727,7 +2188,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-cusco-peru/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Would recommend, mostly out of spite.\" — Verified Traveler",
-    imageCaption: "This is what marketing looked like on a good day."
+    imageCaption: "This is what marketing looked like on a good day.",
+    reviews: [
+      {
+        id: "adventure-cusco-peru-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "adventure-cusco-peru-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "adventure-cusco-peru-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "culture-cusco-peru",
@@ -740,7 +2224,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-cusco-peru/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"I cried. It was probably the wind.\" — Sensitive Traveler",
-    imageCaption: "Taken seconds before it started raining."
+    imageCaption: "Taken seconds before it started raining.",
+    reviews: [
+      {
+        id: "culture-cusco-peru-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "culture-cusco-peru-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "culture-cusco-peru-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "culture-cusco-peru-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "food-cusco-peru",
@@ -753,7 +2267,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-cusco-peru/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"I came for the photo, I stayed out of confusion.\" — Tourist",
-    imageCaption: "Stock photo. Actual location may be nicer."
+    imageCaption: "Stock photo. Actual location may be nicer.",
+    reviews: [
+      {
+        id: "food-cusco-peru-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "food-cusco-peru-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "food-cusco-peru-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "wellness-cusco-peru",
@@ -766,7 +2303,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-cusco-peru/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"I have never laughed or suffered more simultaneously.\" — Local Legend",
-    imageCaption: "Not photoshopped, just lucky lighting."
+    imageCaption: "Not photoshopped, just lucky lighting.",
+    reviews: [
+      {
+        id: "wellness-cusco-peru-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "wellness-cusco-peru-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "wellness-cusco-peru-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "wellness-cusco-peru-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "nature-cusco-peru",
@@ -779,7 +2346,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-cusco-peru/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Booked it twice by accident. No regrets either time.\" — Loyal Fan",
-    imageCaption: "Individual results may vary. This photo did not."
+    imageCaption: "Individual results may vary. This photo did not.",
+    reviews: [
+      {
+        id: "nature-cusco-peru-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "nature-cusco-peru-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "nature-cusco-peru-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "adventure-banff-canada",
@@ -792,7 +2382,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-banff-canada/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Genuinely can't stop thinking about it. Send help.\" — Anonymous",
-    imageCaption: "Accuracy not guaranteed, ambiance is."
+    imageCaption: "Accuracy not guaranteed, ambiance is.",
+    reviews: [
+      {
+        id: "adventure-banff-canada-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "adventure-banff-canada-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "adventure-banff-canada-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "adventure-banff-canada-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "culture-banff-canada",
@@ -805,7 +2425,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-banff-canada/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Told everyone back home. They didn't believe me.\" — Storyteller",
-    imageCaption: "Filter used: none. Luck used: plenty."
+    imageCaption: "Filter used: none. Luck used: plenty.",
+    reviews: [
+      {
+        id: "culture-banff-canada-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "culture-banff-canada-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "culture-banff-canada-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "food-banff-canada",
@@ -818,7 +2461,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-banff-canada/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Somehow exactly what I didn't know I needed.\" — Convert",
-    imageCaption: "Colors slightly enhanced by pure vibes."
+    imageCaption: "Colors slightly enhanced by pure vibes.",
+    reviews: [
+      {
+        id: "food-banff-canada-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "food-banff-canada-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "food-banff-canada-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "food-banff-canada-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "wellness-banff-canada",
@@ -831,7 +2504,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-banff-canada/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"My travel insurance agent has some questions.\" — Thrill Seeker",
-    imageCaption: "No filter, several regrets."
+    imageCaption: "No filter, several regrets.",
+    reviews: [
+      {
+        id: "wellness-banff-canada-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "wellness-banff-canada-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "wellness-banff-canada-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "nature-banff-canada",
@@ -844,7 +2540,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-banff-canada/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"My feet are still recovering. My soul, however, thrives.\" — Optimist",
-    imageCaption: "Actual view may include more tourists."
+    imageCaption: "Actual view may include more tourists.",
+    reviews: [
+      {
+        id: "nature-banff-canada-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "nature-banff-canada-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "nature-banff-canada-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "nature-banff-canada-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "adventure-ubud-indonesia",
@@ -857,7 +2583,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-ubud-indonesia/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Better than my last three relationships, honestly.\" — A Regular",
-    imageCaption: "This photo has more likes than the guide has certifications."
+    imageCaption: "This photo has more likes than the guide has certifications.",
+    reviews: [
+      {
+        id: "adventure-ubud-indonesia-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "adventure-ubud-indonesia-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "adventure-ubud-indonesia-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "culture-ubud-indonesia",
@@ -870,7 +2619,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-ubud-indonesia/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Underpromised, wildly overdelivered, mildly concerning.\" — Realist",
-    imageCaption: "Photo taken before anyone got tired."
+    imageCaption: "Photo taken before anyone got tired.",
+    reviews: [
+      {
+        id: "culture-ubud-indonesia-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "culture-ubud-indonesia-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "culture-ubud-indonesia-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "culture-ubud-indonesia-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "food-ubud-indonesia",
@@ -883,7 +2662,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-ubud-indonesia/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Would recommend, mostly out of spite.\" — Verified Traveler",
-    imageCaption: "This is what marketing looked like on a good day."
+    imageCaption: "This is what marketing looked like on a good day.",
+    reviews: [
+      {
+        id: "food-ubud-indonesia-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "food-ubud-indonesia-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "food-ubud-indonesia-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "wellness-ubud-indonesia",
@@ -896,7 +2698,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-ubud-indonesia/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"I cried. It was probably the wind.\" — Sensitive Traveler",
-    imageCaption: "Taken seconds before it started raining."
+    imageCaption: "Taken seconds before it started raining.",
+    reviews: [
+      {
+        id: "wellness-ubud-indonesia-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "wellness-ubud-indonesia-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "wellness-ubud-indonesia-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "wellness-ubud-indonesia-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "nature-ubud-indonesia",
@@ -909,7 +2741,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-ubud-indonesia/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"I came for the photo, I stayed out of confusion.\" — Tourist",
-    imageCaption: "Stock photo. Actual location may be nicer."
+    imageCaption: "Stock photo. Actual location may be nicer.",
+    reviews: [
+      {
+        id: "nature-ubud-indonesia-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "nature-ubud-indonesia-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "nature-ubud-indonesia-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "adventure-amalfi-italy",
@@ -922,7 +2777,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-amalfi-italy/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"The guide lied about 'almost there' at least four times.\" — Skeptic",
-    imageCaption: "Picture unrelated. Emotionally, at least."
+    imageCaption: "Picture unrelated. Emotionally, at least.",
+    reviews: [
+      {
+        id: "adventure-amalfi-italy-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "adventure-amalfi-italy-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "adventure-amalfi-italy-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "adventure-amalfi-italy-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "culture-amalfi-italy",
@@ -935,7 +2820,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-amalfi-italy/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"The brochure undersold this by a lot, honestly.\" — Believer",
-    imageCaption: "Photographer refused hazard pay."
+    imageCaption: "Photographer refused hazard pay.",
+    reviews: [
+      {
+        id: "culture-amalfi-italy-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "culture-amalfi-italy-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "culture-amalfi-italy-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "food-amalfi-italy",
@@ -948,7 +2856,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-amalfi-italy/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Genuinely can't stop thinking about it. Send help.\" — Anonymous",
-    imageCaption: "Accuracy not guaranteed, ambiance is."
+    imageCaption: "Accuracy not guaranteed, ambiance is.",
+    reviews: [
+      {
+        id: "food-amalfi-italy-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "food-amalfi-italy-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "food-amalfi-italy-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "food-amalfi-italy-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "wellness-amalfi-italy",
@@ -961,7 +2899,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-amalfi-italy/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Told everyone back home. They didn't believe me.\" — Storyteller",
-    imageCaption: "Filter used: none. Luck used: plenty."
+    imageCaption: "Filter used: none. Luck used: plenty.",
+    reviews: [
+      {
+        id: "wellness-amalfi-italy-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "wellness-amalfi-italy-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "wellness-amalfi-italy-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "nature-amalfi-italy",
@@ -974,7 +2935,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-amalfi-italy/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Somehow exactly what I didn't know I needed.\" — Convert",
-    imageCaption: "Colors slightly enhanced by pure vibes."
+    imageCaption: "Colors slightly enhanced by pure vibes.",
+    reviews: [
+      {
+        id: "nature-amalfi-italy-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "nature-amalfi-italy-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "nature-amalfi-italy-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "nature-amalfi-italy-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "adventure-cartagena-colombia",
@@ -987,7 +2978,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-cartagena-colombia/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Would trade my Wi-Fi for this again in a heartbeat.\" — Digital Nomad",
-    imageCaption: "Slightly more scenic than the actual bus ride there."
+    imageCaption: "Slightly more scenic than the actual bus ride there.",
+    reviews: [
+      {
+        id: "adventure-cartagena-colombia-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "adventure-cartagena-colombia-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "adventure-cartagena-colombia-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "culture-cartagena-colombia",
@@ -1000,7 +3014,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-cartagena-colombia/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Ten out of ten, negative one regrets.\" — Math Enthusiast",
-    imageCaption: "Photographic accuracy: aspirational."
+    imageCaption: "Photographic accuracy: aspirational.",
+    reviews: [
+      {
+        id: "culture-cartagena-colombia-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "culture-cartagena-colombia-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "culture-cartagena-colombia-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "culture-cartagena-colombia-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "food-cartagena-colombia",
@@ -1013,7 +3057,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-cartagena-colombia/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Better than my last three relationships, honestly.\" — A Regular",
-    imageCaption: "This photo has more likes than the guide has certifications."
+    imageCaption: "This photo has more likes than the guide has certifications.",
+    reviews: [
+      {
+        id: "food-cartagena-colombia-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "food-cartagena-colombia-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "food-cartagena-colombia-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "wellness-cartagena-colombia",
@@ -1026,7 +3093,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-cartagena-colombia/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Underpromised, wildly overdelivered, mildly concerning.\" — Realist",
-    imageCaption: "Photo taken before anyone got tired."
+    imageCaption: "Photo taken before anyone got tired.",
+    reviews: [
+      {
+        id: "wellness-cartagena-colombia-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "wellness-cartagena-colombia-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "wellness-cartagena-colombia-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "wellness-cartagena-colombia-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "nature-cartagena-colombia",
@@ -1039,7 +3136,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-cartagena-colombia/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Would recommend, mostly out of spite.\" — Verified Traveler",
-    imageCaption: "This is what marketing looked like on a good day."
+    imageCaption: "This is what marketing looked like on a good day.",
+    reviews: [
+      {
+        id: "nature-cartagena-colombia-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "nature-cartagena-colombia-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "nature-cartagena-colombia-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "adventure-jaipur-india",
@@ -1052,7 +3172,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-jaipur-india/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Five stars. Would not survive a sixth.\" — Adventurer",
-    imageCaption: "Not photoshopped, just lucky lighting."
+    imageCaption: "Not photoshopped, just lucky lighting.",
+    reviews: [
+      {
+        id: "adventure-jaipur-india-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "adventure-jaipur-india-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "adventure-jaipur-india-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "adventure-jaipur-india-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "culture-jaipur-india",
@@ -1065,7 +3215,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-jaipur-india/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"10/10, my group chat has not recovered.\" — Repeat Customer",
-    imageCaption: "Individual results may vary. This photo did not."
+    imageCaption: "Individual results may vary. This photo did not.",
+    reviews: [
+      {
+        id: "culture-jaipur-india-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "culture-jaipur-india-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "culture-jaipur-india-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "food-jaipur-india",
@@ -1078,7 +3251,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-jaipur-india/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"The guide lied about 'almost there' at least four times.\" — Skeptic",
-    imageCaption: "Picture unrelated. Emotionally, at least."
+    imageCaption: "Picture unrelated. Emotionally, at least.",
+    reviews: [
+      {
+        id: "food-jaipur-india-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "food-jaipur-india-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "food-jaipur-india-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "food-jaipur-india-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "wellness-jaipur-india",
@@ -1091,7 +3294,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-jaipur-india/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"The brochure undersold this by a lot, honestly.\" — Believer",
-    imageCaption: "Photographer refused hazard pay."
+    imageCaption: "Photographer refused hazard pay.",
+    reviews: [
+      {
+        id: "wellness-jaipur-india-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "wellness-jaipur-india-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "wellness-jaipur-india-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "nature-jaipur-india",
@@ -1104,7 +3330,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-jaipur-india/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Genuinely can't stop thinking about it. Send help.\" — Anonymous",
-    imageCaption: "Accuracy not guaranteed, ambiance is."
+    imageCaption: "Accuracy not guaranteed, ambiance is.",
+    reviews: [
+      {
+        id: "nature-jaipur-india-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "nature-jaipur-india-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "nature-jaipur-india-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "nature-jaipur-india-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "adventure-tbilisi-georgia",
@@ -1117,7 +3373,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-tbilisi-georgia/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Booked on a whim. Left with a personality change.\" — New Person",
-    imageCaption: "No filter, several regrets."
+    imageCaption: "No filter, several regrets.",
+    reviews: [
+      {
+        id: "adventure-tbilisi-georgia-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "adventure-tbilisi-georgia-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "adventure-tbilisi-georgia-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "culture-tbilisi-georgia",
@@ -1130,7 +3409,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-tbilisi-georgia/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Left my dignity somewhere back at the start.\" — First-Timer",
-    imageCaption: "Actual view may include more tourists."
+    imageCaption: "Actual view may include more tourists.",
+    reviews: [
+      {
+        id: "culture-tbilisi-georgia-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "culture-tbilisi-georgia-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "culture-tbilisi-georgia-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "culture-tbilisi-georgia-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "food-tbilisi-georgia",
@@ -1143,7 +3452,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-tbilisi-georgia/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Would trade my Wi-Fi for this again in a heartbeat.\" — Digital Nomad",
-    imageCaption: "Slightly more scenic than the actual bus ride there."
+    imageCaption: "Slightly more scenic than the actual bus ride there.",
+    reviews: [
+      {
+        id: "food-tbilisi-georgia-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "food-tbilisi-georgia-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "food-tbilisi-georgia-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "wellness-tbilisi-georgia",
@@ -1156,7 +3488,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-tbilisi-georgia/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Ten out of ten, negative one regrets.\" — Math Enthusiast",
-    imageCaption: "Photographic accuracy: aspirational."
+    imageCaption: "Photographic accuracy: aspirational.",
+    reviews: [
+      {
+        id: "wellness-tbilisi-georgia-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "wellness-tbilisi-georgia-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "wellness-tbilisi-georgia-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "wellness-tbilisi-georgia-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "nature-tbilisi-georgia",
@@ -1169,7 +3531,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-tbilisi-georgia/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Better than my last three relationships, honestly.\" — A Regular",
-    imageCaption: "This photo has more likes than the guide has certifications."
+    imageCaption: "This photo has more likes than the guide has certifications.",
+    reviews: [
+      {
+        id: "nature-tbilisi-georgia-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "nature-tbilisi-georgia-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "nature-tbilisi-georgia-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "adventure-zanzibar-tanzania",
@@ -1182,7 +3567,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-zanzibar-tanzania/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"I have never laughed or suffered more simultaneously.\" — Local Legend",
-    imageCaption: "Taken seconds before it started raining."
+    imageCaption: "Taken seconds before it started raining.",
+    reviews: [
+      {
+        id: "adventure-zanzibar-tanzania-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "adventure-zanzibar-tanzania-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "adventure-zanzibar-tanzania-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "adventure-zanzibar-tanzania-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "culture-zanzibar-tanzania",
@@ -1195,7 +3610,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-zanzibar-tanzania/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"Booked it twice by accident. No regrets either time.\" — Loyal Fan",
-    imageCaption: "Stock photo. Actual location may be nicer."
+    imageCaption: "Stock photo. Actual location may be nicer.",
+    reviews: [
+      {
+        id: "culture-zanzibar-tanzania-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "culture-zanzibar-tanzania-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "culture-zanzibar-tanzania-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "food-zanzibar-tanzania",
@@ -1208,7 +3646,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-zanzibar-tanzania/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"Five stars. Would not survive a sixth.\" — Adventurer",
-    imageCaption: "Not photoshopped, just lucky lighting."
+    imageCaption: "Not photoshopped, just lucky lighting.",
+    reviews: [
+      {
+        id: "food-zanzibar-tanzania-review-1",
+        author: "Elena Petrova",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "food-zanzibar-tanzania-review-2",
+        author: "Jonas Weber",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "food-zanzibar-tanzania-review-3",
+        author: "Noah Kim",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "food-zanzibar-tanzania-review-4",
+        author: "Omar Haddad",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "wellness-zanzibar-tanzania",
@@ -1221,7 +3689,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-zanzibar-tanzania/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"10/10, my group chat has not recovered.\" — Repeat Customer",
-    imageCaption: "Individual results may vary. This photo did not."
+    imageCaption: "Individual results may vary. This photo did not.",
+    reviews: [
+      {
+        id: "wellness-zanzibar-tanzania-review-1",
+        author: "Tomás Silva",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "wellness-zanzibar-tanzania-review-2",
+        author: "Diego Fernández",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "wellness-zanzibar-tanzania-review-3",
+        author: "Yuki Tanaka",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "nature-zanzibar-tanzania",
@@ -1234,7 +3725,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-zanzibar-tanzania/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"The guide lied about 'almost there' at least four times.\" — Skeptic",
-    imageCaption: "Picture unrelated. Emotionally, at least."
+    imageCaption: "Picture unrelated. Emotionally, at least.",
+    reviews: [
+      {
+        id: "nature-zanzibar-tanzania-review-1",
+        author: "Isabela Costa",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "nature-zanzibar-tanzania-review-2",
+        author: "Amara Okafor",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "nature-zanzibar-tanzania-review-3",
+        author: "Chloe Dubois",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "nature-zanzibar-tanzania-review-4",
+        author: "Tomás Silva",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "adventure-seville-spain",
@@ -1247,7 +3768,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/adventure-seville-spain/1200/800",
     duration: "Half-day",
     reviewSnippet: "\"My travel insurance agent has some questions.\" — Thrill Seeker",
-    imageCaption: "Filter used: none. Luck used: plenty."
+    imageCaption: "Filter used: none. Luck used: plenty.",
+    reviews: [
+      {
+        id: "adventure-seville-spain-review-1",
+        author: "Maya Chen",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "adventure-seville-spain-review-2",
+        author: "Ethan Brooks",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "adventure-seville-spain-review-3",
+        author: "Marcus Webb",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   },
   {
     id: "culture-seville-spain",
@@ -1260,7 +3804,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/culture-seville-spain/1200/800",
     duration: "Full-day",
     reviewSnippet: "\"My feet are still recovering. My soul, however, thrives.\" — Optimist",
-    imageCaption: "Colors slightly enhanced by pure vibes."
+    imageCaption: "Colors slightly enhanced by pure vibes.",
+    reviews: [
+      {
+        id: "culture-seville-spain-review-1",
+        author: "Liam O'Connor",
+        rating: 5,
+        date: "2 weeks ago",
+        comment: "Exceeded expectations, which were admittedly very low."
+      },
+      {
+        id: "culture-seville-spain-review-2",
+        author: "Lucas Meyer",
+        rating: 4,
+        date: "3 weeks ago",
+        comment: "My travel companion still won't stop talking about it."
+      },
+      {
+        id: "culture-seville-spain-review-3",
+        author: "Aisha Rahman",
+        rating: 5,
+        date: "1 month ago",
+        comment: "My group chat is still processing what happened."
+      },
+      {
+        id: "culture-seville-spain-review-4",
+        author: "Maya Chen",
+        rating: 2,
+        date: "2 months ago",
+        comment: "The 'small group' had eleven strangers and one opinion about it."
+      }
+    ]
   },
   {
     id: "food-seville-spain",
@@ -1273,7 +3847,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/food-seville-spain/1200/800",
     duration: "2 hours",
     reviewSnippet: "\"Booked on a whim. Left with a personality change.\" — New Person",
-    imageCaption: "No filter, several regrets."
+    imageCaption: "No filter, several regrets.",
+    reviews: [
+      {
+        id: "food-seville-spain-review-1",
+        author: "Sofia Rossi",
+        rating: 4,
+        date: "1 month ago",
+        comment: "Ten out of ten, no notes, several bruises."
+      },
+      {
+        id: "food-seville-spain-review-2",
+        author: "Ingrid Larsson",
+        rating: 5,
+        date: "2 months ago",
+        comment: "Better than advertised, which is a first for a vacation activity."
+      },
+      {
+        id: "food-seville-spain-review-3",
+        author: "Rahul Verma",
+        rating: 2,
+        date: "3 months ago",
+        comment: "I paid for an adventure and received a cautionary tale."
+      }
+    ]
   },
   {
     id: "wellness-seville-spain",
@@ -1286,7 +3883,37 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/wellness-seville-spain/1200/800",
     duration: "3 hours",
     reviewSnippet: "\"Left my dignity somewhere back at the start.\" — First-Timer",
-    imageCaption: "Actual view may include more tourists."
+    imageCaption: "Actual view may include more tourists.",
+    reviews: [
+      {
+        id: "wellness-seville-spain-review-1",
+        author: "Fatima Al-Sayed",
+        rating: 5,
+        date: "3 months ago",
+        comment: "Simple, unforgettable, mildly life-altering."
+      },
+      {
+        id: "wellness-seville-spain-review-2",
+        author: "Kwame Mensah",
+        rating: 4,
+        date: "6 months ago",
+        comment: "Would do it again just to see everyone's reactions."
+      },
+      {
+        id: "wellness-seville-spain-review-3",
+        author: "Nina Kowalski",
+        rating: 5,
+        date: "2 days ago",
+        comment: "A perfect afternoon, minus the part where I nearly cried."
+      },
+      {
+        id: "wellness-seville-spain-review-4",
+        author: "Sofia Rossi",
+        rating: 2,
+        date: "1 week ago",
+        comment: "Guide was 40 minutes late and 0% apologetic about it."
+      }
+    ]
   },
   {
     id: "nature-seville-spain",
@@ -1299,7 +3926,30 @@ export const EXPERIENCES: Experience[] = [
     imageUrl: "https://picsum.photos/seed/nature-seville-spain/1200/800",
     duration: "Multi-day",
     reviewSnippet: "\"Would trade my Wi-Fi for this again in a heartbeat.\" — Digital Nomad",
-    imageCaption: "Slightly more scenic than the actual bus ride there."
+    imageCaption: "Slightly more scenic than the actual bus ride there.",
+    reviews: [
+      {
+        id: "nature-seville-spain-review-1",
+        author: "Omar Haddad",
+        rating: 4,
+        date: "2 days ago",
+        comment: "Absolutely worth it. My legs disagree, but my heart is thrilled."
+      },
+      {
+        id: "nature-seville-spain-review-2",
+        author: "Freya Andersen",
+        rating: 5,
+        date: "1 week ago",
+        comment: "The kind of experience you brag about for years."
+      },
+      {
+        id: "nature-seville-spain-review-3",
+        author: "Priya Sharma",
+        rating: 2,
+        date: "2 weeks ago",
+        comment: "Overpriced for the amount of standing around we did."
+      }
+    ]
   }
 ];
 
