@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useFavorites } from "@/context/FavoritesContext";
 import { EXPERIENCES } from "@/data/experiences";
 
@@ -22,8 +23,14 @@ export default function ProfileView() {
   return (
     <div className="mx-auto max-w-4xl px-6 py-12">
       <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
-        <div className="flex h-24 w-24 shrink-0 items-center justify-center rounded-full bg-accent font-display text-3xl text-accent-foreground">
-          AR
+        <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full ring-2 ring-accent/20">
+          <Image
+            src="https://github.com/rubenlosada11.png"
+            alt="Rubén Losada"
+            fill
+            sizes="96px"
+            className="object-cover"
+          />
         </div>
         <div>
           <h1 className="font-display text-3xl text-foreground">Rubén Losada</h1>
