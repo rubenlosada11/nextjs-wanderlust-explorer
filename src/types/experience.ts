@@ -10,4 +10,11 @@ export interface Experience {
   rating: number;
   imageUrl: string;
   duration: string;
+  reviewSnippet: string;
+  imageCaption: string;
+}
+
+export interface Coordinates {
+  lat: number;
+  lng: number;
 }

@@ -26,15 +26,13 @@ export default function ProfileView() {
           AR
         </div>
         <div>
-          <h1 className="font-display text-3xl text-foreground">Alex Rivera</h1>
-          <p className="text-muted">Based in Lisbon, Portugal</p>
+          <h1 className="font-display text-3xl text-foreground">Rubén Losada</h1>
+          <p className="text-muted">Based in Leganés, Madrid</p>
         </div>
       </div>
 
       <p className="mt-6 max-w-2xl leading-relaxed text-foreground/90">
-        Longtime backpacker turned slow-travel enthusiast. I collect street-food recommendations,
-        sunrise hikes, and any excuse to learn a new language mid-trip. Wanderlust Explorer is
-        where I plan what&apos;s next.
+        From Leganés (Madrid) with a passport full of stamps: I’m a film and sports fan who travels to chase real stories—local markets, neighborhood matches, and sunrise hikes—always picking up a few phrases in the local language along the way. Wanderlust Explorer is where I plan what’s next.
       </p>
 
       <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">

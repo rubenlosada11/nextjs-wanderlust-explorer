@@ -3,6 +3,7 @@ import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 import { FavoritesProvider } from "@/context/FavoritesContext";
 import Navbar from "@/components/Navbar";
+import ScrollToTopButton from "@/components/ScrollToTopButton";
 
 const bodyFont = Inter({
   variable: "--font-body",
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <FavoritesProvider>
           <Navbar />
           <main className="flex-1">{children}</main>
+          <ScrollToTopButton />
         </FavoritesProvider>
       </body>
     </html>
